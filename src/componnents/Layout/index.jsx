@@ -1,9 +1,7 @@
 import React from "react";
-import TableRow from "../TableRow/index";
 import style from "./style.module.css";
+import TableRow from "../TableRow/index";
 function index({ data }) {
-  // console.log(data);
-
   return (
     <table>
       <tr>

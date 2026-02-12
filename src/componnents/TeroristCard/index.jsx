@@ -1,6 +1,6 @@
 import React from "react";
 import style from "./style.module.css";
-function index({ data,display }) {
+function index({ data, display }) {
   const {
     imageUrl,
     name,
@@ -11,7 +11,7 @@ function index({ data,display }) {
   } = data;
   const divRef = document.getElementsByClassName(`${style.card}`);
   return (
-    <section  className={`${style.card} ${style[display]}`}>
+    <section className={`${style.card} ${style[display]}`}>
       <img
         src={
           imageUrl ||
@@ -28,9 +28,7 @@ function index({ data,display }) {
       </section>
       <button
         onClick={() => {
-          console.log(divRef);
           divRef[0].remove();
-          //   divRef.current.removeChild(divRef.current.children[0]);
         }}
       >
         X

@@ -8,7 +8,6 @@ import Summary from "../Summary/index";
 import TeroristCard from "../TeroristCard/index";
 
 function index({ terorist }) {
-
   const {
     imageUrl,
     name,
@@ -17,14 +16,13 @@ function index({ terorist }) {
     status,
     relationToIsraelSummary,
   } = terorist;
-const [display, setdisplay] = useState(false)
+  const [display, setdisplay] = useState(false);
   return (
-    <tr onClick={()=>{
-     setdisplay(!display)
-      
-    //  return <TeroristCard data={data[0]} />
-
-    }}>
+    <tr
+      onClick={() => {
+        setdisplay(!display);
+      }}
+    >
       <NameBox imageUrl={imageUrl} name={name} organization={organization} />
       <OrganizationBox organization={organization} />
       <AttacksBoxs attacksCount={attacksCount} />
