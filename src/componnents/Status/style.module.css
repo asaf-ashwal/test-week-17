@@ -1,0 +1,19 @@
+.box {
+  width: fit-content;
+  padding: 8px 22px;
+  border-radius: 5px;
+  font-size: x-large;
+  color: white;
+}
+.active {
+  background-color: red;
+}
+.quiet {
+  background-color: orange;
+}
+.dead {
+  background-color: rgb(185, 185, 185);
+}
+.agent {
+  background-color: greenyellow;
+}

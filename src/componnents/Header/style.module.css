@@ -1,0 +1,24 @@
+header nav {
+  height: 4rem;
+  display: flex;
+  align-items: center;
+}
+header nav input {
+  background-color: antiquewhite;
+  border: none;
+  width: 250px;
+  height: 3rem;
+}
+header nav select {
+  background-color: aquamarine;
+  width: 170px;
+  height: 3rem;
+  margin-left: 1rem;
+}
+header nav button {
+  border-radius: 10px;
+  margin-left: 1rem;
+  width: 170px;
+  height: 3rem;
+  background-color: rgb(51, 51, 189);
+}

@@ -1,0 +1,17 @@
+.attacksBoxs{
+    /* width: 100%; */
+}
+.attacksBoxs div {
+  display: inline-block;
+  font-size: large;
+  padding: 3px ;
+  border-radius: 5px;
+  background-color: rgb(131, 128, 128);
+  color: white;
+}
+
+.attacksBoxs p {
+  font-size: x-large;
+  margin-left: .5rem;
+  display: inline-block;
+}
