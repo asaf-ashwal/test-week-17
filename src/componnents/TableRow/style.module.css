@@ -1,9 +1,9 @@
-
-tr td{
-    background-color: aqua;
-    width: 10rem;
+tr td {
+  /* background-color: rgb(226, 231, 231); */
+  width: 10rem;
 }
-.options{
-    font-size: xx-large;
-    font-weight: 900;
+.options {
+  font-size: xx-large;
+  font-weight: 900;
+  padding: 0 5px;
 }

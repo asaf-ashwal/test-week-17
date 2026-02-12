@@ -1,24 +1,31 @@
-
-tr{
-    text-align: left;
-    /* width: fit-content; */
-    background-color: blueviolet;
+tr {
+  position: relative;
+  text-align: left;
+  /* width: fit-content; */
+  height: 2rem;
 }
-table{
-    width: calc(100vw - 60px);
+tr th{
+  background-color: rgb(171, 170, 172);
 }
-table tr th:nth-of-type(1){
+tr:hover{
+/* scale: 1; */
+background-color: rgb(220, 220, 221);
+}
+table {
+  width: calc(100vw - 60px);
+}
+table tr th:nth-of-type(1) {
   width: 450px;
 }
-table tr th:nth-of-type(3){
+table tr th:nth-of-type(3) {
   width: 150px;
 }
-table tr th:nth-of-type(4){
+table tr th:nth-of-type(4) {
   width: 100px;
 }
-table tr th:nth-of-type(5){
+table tr th:nth-of-type(5) {
   width: 450px;
 }
-table tr th:nth-of-type(6){
+table tr th:nth-of-type(6) {
   width: 20px;
 }

@@ -10,7 +10,7 @@ header nav input {
   height: 3rem;
 }
 header nav select {
-  background-color: aquamarine;
+  background-color: rgb(216, 216, 216);
   width: 170px;
   height: 3rem;
   margin-left: 1rem;

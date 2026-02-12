@@ -8,14 +8,12 @@ function index({ filteredData, setFilteredData, data }) {
         <input
           type="text"
           onChange={(e) => {
-            
-              setFilteredData(
-                data.filter((el) => {
-                  return el.name.includes(e.target.value);
-                }),
-              );
-            }
-          }
+            setFilteredData(
+              data.filter((el) => {
+                return el.name.includes(e.target.value);
+              }),
+            );
+          }}
           placeholder="Search By Name..."
         />
         <input
@@ -23,22 +21,50 @@ function index({ filteredData, setFilteredData, data }) {
           type="number"
           placeholder="Search By Attacks"
           onChange={(e) => {
-            if (!e.target.value > 1) {
+            console.log(e.target.value);
+            
+            if (e.target.value === '') {
               setFilteredData(data);
             } else {
-            setFilteredData(
-              data.filter((el) => {
-                return el.attacksCount == e.target.value;
-              }),
-            );
-          }}}
+              setFilteredData(
+                data.filter((el) => {
+                  return el.attacksCount == e.target.value;
+                }),
+              );
+            }
+          }}
         />
-        <select onSelect={(e)=>{
-          
-        }} name="status" id="">
-          <option value="a">status</option>
+        <select
+          onChange={(e) => {
+            if (e.target.value == "all") {
+              setFilteredData(data);
+            } else {
+              setFilteredData(
+                data.filter((el) => {
+                  return el.status === e.target.value;
+                }),
+              );
+            }
+          }}
+          name="status"
+          id=""
+        >
+          <option value="all">All</option>
+          <option value="active">Active</option>
+          <option value="quiet">Quiet</option>
+          <option value="dead">Dead</option>
+          <option value="agent"> Israeli Agent</option>
         </select>
-        <button>Find Most Dangerous</button>
+        <button
+          onClick={(e) => {
+            const fData = data
+              .filter((el) => el.imageUrl && el.status === "active")
+              .sort((a, b) => a.attacksCount - b.attacksCount);
+            setFilteredData([fData[fData.length - 1]]);
+          }}
+        >
+          Find Most Dangerous
+        </button>
       </nav>
     </header>
   );
